@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
 import { supabase } from '@/lib/supabase';
 import AppLayout from '@/components/AppLayout';
+import StoriesBar from '@/components/StoriesBar';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { Heart, MessageCircle, MoreHorizontal } from 'lucide-react';
@@ -117,6 +118,9 @@ export default function FeedPage() {
 
   return (
     <AppLayout>
+      {/* Stories */}
+      <StoriesBar />
+
       {/* Post composer */}
       <div className="glass-card rounded-2xl p-4 mb-6">
         <div className="flex gap-3">
