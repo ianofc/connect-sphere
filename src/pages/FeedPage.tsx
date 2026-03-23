@@ -118,6 +118,9 @@ export default function FeedPage() {
 
   return (
     <AppLayout>
+      {/* Stories */}
+      <StoriesBar />
+
       {/* Post composer */}
       <div className="glass-card rounded-2xl p-4 mb-6">
         <div className="flex gap-3">
