@@ -23,7 +23,8 @@ export default function LoginPage() {
     try {
       if (isRegister) {
         await signUp(email, password, username, displayName);
-        toast.success('Conta criada! Verifique seu email.');
+        // Mensagem alterada: o utilizador já não precisa de verificar o email
+        toast.success('Conta criada com sucesso! Bem-vindo!');
       } else {
         await signIn(email, password);
         toast.success('Bem-vindo de volta!');
